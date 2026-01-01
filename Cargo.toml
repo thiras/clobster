@@ -54,7 +54,7 @@ toml = "0.8"
 async-trait = "0.1"
 
 # Crypto/Wallet
-alloy-signer = "0.6"
+alloy-signer = "0.7"
 alloy-signer-local = "0.6"
 
 [dev-dependencies]
