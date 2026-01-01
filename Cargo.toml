@@ -12,7 +12,7 @@ categories = ["command-line-interface", "finance"]
 [dependencies]
 # TUI Framework
 ratatui = { version = "0.29", features = ["all-widgets"] }
-crossterm = "0.28"
+crossterm = "0.29"
 
 # Polymarket API Client
 polymarket-rs = "0.1.5"
