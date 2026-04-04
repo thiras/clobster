@@ -48,7 +48,7 @@ pub use context::{MarketSnapshot, OrderSnapshot, PositionSnapshot, StrategyConte
 pub use engine::{StrategyEngine, StrategyHandle, StrategyStatus};
 pub use risk::{RiskConfig, RiskGuard, RiskViolation};
 pub use signal::{Signal, SignalStrength, SignalType};
-pub use strategies::{MeanReversionStrategy, MomentumStrategy, SpreadStrategy};
+pub use strategies::{MeanReversionStrategy, MomentumStrategy, SpreadStrategy, VolatilityStrategy};
 pub use traits::{
     ParameterDef, ParameterType, ParameterValue, Strategy, StrategyConfig, StrategyMetadata,
 };
